@@ -1,0 +1,4 @@
+controller:
+  service:
+    annotations:
+      service.beta.kubernetes.io/upcloud-loadbalancer-type: public
